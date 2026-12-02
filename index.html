@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="具身智能与机器人操作个人研究主页。围绕自动充电，介绍视觉引导插接、偏差恢复与真机示教数据采集。">
+  <meta name="color-scheme" content="light">
+  <title>具身智能与机器人操作 · 研究者主页</title>
+  <link rel="stylesheet" href="./minimal-light.css">
+  <link rel="stylesheet" href="./publications.css">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./profile-data.js" defer></script>
+  <script src="./profile.js" defer></script>
+  <script src="./illustration.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#about"><span lang="zh-CN">跳至研究简介</span><span lang="en">Skip to research overview</span></a>
+  <div class="wrapper">
+    <header>
+      <div class="identity">
+        <h1 id="profile-name"><span lang="zh-CN">研究者主页</span><span lang="en">Research profile</span></h1>
+        <p id="profile-affiliation" hidden></p>
+        <div id="profile-links" hidden></div>
+      </div>
+      <nav class="contents">
+        <a href="#about"><span lang="zh-CN">研究简介</span><span lang="en">Overview</span></a>
+        <a href="#work"><span lang="zh-CN">代表工作</span><span lang="en">Selected work</span></a>
+        <a href="#publications" id="pub-nav" hidden><span lang="zh-CN">论文</span><span lang="en">Publications</span></a>
+      </nav>
+      <div class="tools">
+        <button id="lang-toggle" type="button" hidden>English</button>
+        <button id="print" type="button" hidden><span lang="zh-CN">打印主页</span><span lang="en">Print profile</span></button>
+      </div>
+    </header>
+    <section class="content" role="main" id="main-content">
+      <div id="about" class="block overview">
+        <h2><span lang="zh-CN">具身智能与机器人操作</span><span lang="en">Embodied AI and<br>robot manipulation</span></h2>
+        <p class="intro"><span lang="zh-CN">我研究机器人在操作中遇到偏差时，如何从示范中学会调整动作。一个具体的问题是，当充电插头偏离插孔，机械臂怎样利用视觉反馈重新对准并完成插入？</span><span lang="en">I study how robots learn from demonstrations to recover from errors during manipulation. In robotic charging, for example, how can a robot use vision to realign a plug that has drifted away from the socket and complete the insertion?</span></p>
+      </div>
+      <div class="block" id="work">
+        <h2><span lang="zh-CN">代表工作</span><span lang="en">Selected work</span></h2>
+        <article class="project">
+          <div class="pub-row">
+            <figure>
+              <canvas id="robot-figure" width="540" height="360" role="img" aria-labelledby="figure-caption"></canvas>
+              <figcaption id="figure-caption"><span lang="zh-CN">机械臂插接示意</span><span lang="en">Robotic insertion schematic</span></figcaption>
+            </figure>
+            <div class="project-text">
+              <h3><span lang="zh-CN">自动充电中的对准与纠偏</span><span lang="en">Recovering alignment in robotic charging</span></h3>
+              <p><span lang="zh-CN">我负责视觉–语言–动作（VLA）策略从接近充电口、对准到插入的动作环节。针对真机上偏离插孔后难以回正的问题，我设计了纠偏示范，并编写真机轨迹采集程序。</span><span lang="en">I worked on the vision–language–action (VLA) policy for approach, alignment and insertion. When the robot struggled to recover from misalignment, I designed corrective demonstrations and wrote software to collect trajectories on the robot.</span></p>
+            </div>
+          </div>
+          <details id="project-detail">
+            <summary><span lang="zh-CN">示教思路与评估方式</span><span lang="en">Demonstrations and evaluation</span></summary>
+            <p><span lang="zh-CN">顺利插入的轨迹展示了怎样到达目标。我补充记录了插头偏离后重新对准的动作，并在真机上比较使用不同示范数据训练的策略能否恢复对准。</span><span lang="en">Successful insertions show the robot how to reach the target. I recorded additional demonstrations that recover from misalignment, then compared policies trained on different demonstration sets by testing whether they could realign the plug on the robot.</span></p>
+          </details>
+        </article>
+      </div>
+      <div id="publications" class="block publications" hidden>
+        <h2 class="publications-heading"><span lang="zh-CN">论文</span><span lang="en">Publications</span></h2>
+        <ol id="pub-list" class="bibliography"></ol>
+      </div>
+      <div class="credit"><span lang="zh-CN">页面模板</span><span lang="en">Theme</span> · <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a></div>
+    </section>
+  </div>
+</body>
+</html>
